@@ -10,13 +10,24 @@ canvas { display: block; width: 100%; height: 100%; }
 .speed strong { font-size: 27px; font-variant-numeric: tabular-nums; }
 .speed small { font-size: 9px; opacity: .7; }
 .hint { position: absolute; top: 76px; left: 16px; font-size: 10px; letter-spacing: 1.5px; background: #101820a8; padding: 7px 10px; border-radius: 7px; }
-.controls { position: absolute; left: 0; right: 0; bottom: max(22px, env(safe-area-inset-bottom)); display: flex; align-items: end; justify-content: space-between; padding: 0 18px; pointer-events: auto; }
-.steer, .drive { display: flex; align-items: end; gap: 10px; }
-button { width: 62px; height: 62px; border: 1px solid #ffffff50; border-radius: 18px; color: white; background: #101820b8; font-size: 21px; font-weight: 800; backdrop-filter: blur(8px); touch-action: none; }
+.controls { position: absolute; left: 0; right: 0; bottom: max(22px, env(safe-area-inset-bottom)); display: flex; align-items: end; justify-content: space-between; gap: 8px; padding: 0 10px; pointer-events: auto; }
+.steer, .drive { display: flex; align-items: end; gap: 6px; }
+button { width: 56px; height: 58px; border: 1px solid #ffffff50; border-radius: 16px; color: white; background: #101820b8; font-size: 21px; font-weight: 800; backdrop-filter: blur(8px); touch-action: none; }
 button.active { background: #e0a42c; color: #111; transform: scale(.96); }
 button.secondary, button.drift, button.gas { font-size: 10px; letter-spacing: .5px; }
-button.gas { width: 72px; height: 76px; background: #16834e; }
+.drive button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; padding: 5px 3px; }
+.drive button.secondary, .drive button.drift { width: 54px; height: 64px; }
+.control-icon { width: 22px; height: 22px; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.control-label { font-size: 10px; line-height: 1.2; letter-spacing: .25px; }
+button.gas { width: 60px; height: 76px; background: #16834e; }
 button.drift { background: #bd542e; }
 #loading, #error { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 12px 16px; border-radius: 10px; background: #101820d9; font-size: 11px; letter-spacing: 1px; }
 #error { color: #ffd1c8; max-width: 85vw; text-align: center; }
+@media (max-width: 360px) {
+  .controls { gap: 6px; padding: 0 8px; }
+  .steer, .drive { gap: 4px; }
+  .steer button { width: 50px; height: 56px; }
+  .drive button.secondary, .drive button.drift { width: 48px; height: 60px; }
+  button.gas { width: 56px; height: 70px; }
+}
 @media (min-width: 800px) { .controls { padding: 0 38px 12px; } button { width: 70px; height: 70px; } }
