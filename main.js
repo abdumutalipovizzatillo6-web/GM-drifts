@@ -74,7 +74,7 @@ const carRoot = new THREE.Group();
 scene.add(carRoot);
 let carLoaded = false;
 const loader = new GLTFLoader();
-loader.load('/models/chevrolet_onix.glb', (gltf) => {
+loader.load('/chevrolet_onix.glb', (gltf) => {
   const car = gltf.scene;
   car.traverse(o => {
     if (o.isMesh) {

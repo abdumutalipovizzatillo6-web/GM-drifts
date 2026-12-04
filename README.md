@@ -15,10 +15,13 @@ Android-first, mobile-browser 3D driving prototype featuring the supplied Chevro
 3. Run `npm run dev`.
 4. Open the shown local URL on a phone on the same Wi-Fi, or use the browser on the computer.
 
-## Build
-`npm run build`
+## Deploy to Vercel
+Import this GitHub repository in Vercel and keep the detected Vite settings:
+- Build command: `npm run build`
+- Output directory: `dist`
+- Install command: `npm install`
 
-The deployable site is generated in `dist/`. It can be deployed to Netlify or GitHub Pages.
+The deployable site is generated in `dist/`.
 
 ## Notes
 This is an early playable prototype, not a finished open-world game. The current vehicle movement is arcade-style placeholder physics; the next development pass should add proper wheel colliders/suspension, collision boundaries, a larger streamed map, and mobile performance testing.
