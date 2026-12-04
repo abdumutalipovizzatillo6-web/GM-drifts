@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0b1118" />
+  <title>GM DRIFT: UZBEKISTAN</title>
+</head>
+<body>
+  <div id="game">
+    <div class="topbar">
+      <div class="brand"><b>GM DRIFT</b><span>UZBEKISTAN · PROTOTYPE</span></div>
+      <div class="speed"><strong id="speed">0</strong><small>KM/H</small></div>
+    </div>
+    <div class="hint" id="hint">ONIX · FREE DRIVE</div>
+    <div class="controls">
+      <div class="steer">
+        <button id="left" aria-label="Chapga">◀</button>
+        <button id="right" aria-label="O‘ngga">▶</button>
+      </div>
+      <div class="drive">
+        <button id="brake" class="secondary">TORMOZ</button>
+        <button id="handbrake" class="drift">DRIFT</button>
+        <button id="gas" class="gas">GAZ</button>
+      </div>
+    </div>
+    <div id="loading">ONIX YUKLANMOQDA...</div>
+    <div id="error" hidden></div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
